@@ -29,6 +29,8 @@ PyCharm — интегрированная среда разработки (IDE)
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/master/src/img/pycharm/w-7.png)
 
+8. Перезагружаем компьютер
+
 ## macOS
 1. Переходим на [страницу](https://www.jetbrains.com/ru-ru/pycharm/download/#section=mac) PyCharm, выбираем Community версию и начинаем загрузку.
 
@@ -49,3 +51,4 @@ PyCharm — интегрированная среда разработки (IDE)
 5. PyCharm предложит прочитать пользовательское соглашение — читаем и соглашаемся.
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/master/src/img/pycharm/m-5.png)
+
