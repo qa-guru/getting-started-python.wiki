@@ -9,21 +9,21 @@
 
 Запускаем скачанный установщик. В открывшемся окне проверяем, что на на двух чекбоксах стоят галочки. Если нет, то ставим их самостоятельно и нажимаем кнопку «Install Now».
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/master/src/img/python/win-1.jpg)
+![](https://github.com/qa-guru/getting-started-python/blob/prepare-for-intro-lesson/src/img/python/win-1.jpg)
 
 После этого начнется процесс установки и в окне будет выводиться прогресс.
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/master/src/img/python/win-2.jpg)
+![](https://github.com/qa-guru/getting-started-python/blob/prepare-for-intro-lesson/src/img/python/win-2.jpg)
 
 Установка займет несколько минут и после этого появится следующее окно, которое можно будет закрыть:
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/master/src/img/python/win-3.jpg)
+![](https://github.com/qa-guru/getting-started-python/blob/prepare-for-intro-lesson/src/img/python/win-3.jpg)
 
 **Шаг 3 — проверяем корректность установки Python**
 
 Теперь надо убедиться, что Python успешно установился и распознается системой. Для этого переходим в командную строку Windows. После вводим `python`  и нажимаем Enter. Если все установка прошла успешно, то в командной строке появится версия Python.
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/master/src/img/python/win-4.jpg)
+![](https://github.com/qa-guru/getting-started-python/blob/prepare-for-intro-lesson/src/img/python/win-4.jpg)
 
 **Шаг 4 — проверяем корректность установки pip**
 
@@ -31,7 +31,7 @@ Pip — система управления пакетами, используе
 
 В командной строке вводим команду `pip -V`. Если все установилось, то в командной строке появится версия pip и путь к файлу.
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/master/src/img/python/win-5.jpg)
+![](https://github.com/qa-guru/getting-started-python/blob/prepare-for-intro-lesson/src/img/python/win-5.jpg)
 
 
 ## macOS
@@ -47,15 +47,13 @@ Pip — система управления пакетами, используе
 
 Если вдруг автоматическое определение не сработало, то можно выбрать операционную систему вручную.
 
-Если у вас Mac на процессоре M1, то важно, чтобы на вашей машине был установлен транслятор Rosetta. Несмотря на то, что Python может нативно запускаться на M1, некоторые функции быстрее работают через Rosetta.
-
 **Шаг 2 — запускаем установщик**
 
 Двойным кликом открываем скачанный файл и проходим по шагам установки. Система попросить прочитать пользовательское соглашение и принять его, после надо будет выбрать место для установки на диске (оставить по умолчанию) и ввести пароль.
 
 Установка займет несколько минут и после появится такое сообщение в окне:
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/master/src/img/python/mac-1.png)
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/python/mac-1.png)
 
 **Шаг 3 — проверяем корректность установки Python**
 
