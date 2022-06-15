@@ -26,3 +26,4 @@ PyCharm — интегрированная среда разработки (IDE)
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/py/mac-2.png)
 
 5. Нажимаем Install.
+6. Перезагружаем компьютер.
