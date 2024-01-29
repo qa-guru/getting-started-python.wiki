@@ -1,13 +1,12 @@
 Selene — библиотека для браузерных UI-тестов на Python
 
-## Windows
-1. Открываем командную строку.
-2. Вводим команду `pip install selene` и нажимаем Enter.
-3. Если на компьютере установлено сразу две версии Python, то команда выше может не сработать. Поэтому можно попробовать ввести `pip3 install selene` или `python -m pip install selene`.
-4. Дожидаемся конца установки.
+## Windows и macOS
+1. Открываем терминал в проекте( для этого нажимаем на иконку терминала в PyCharm)
 
-## macOS
-1. Открываем терминал.
-2. Вводим команду `pip install selene` и нажимаем Enter.
-3. Если на компьютере установлено сразу две версии Python, то команда выше может не сработать. Поэтому можно попробовать ввести `pip3 install selene` или `python -m pip install selene`.
-4. Дожидаемся конца установки.
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/terminal_w.jpeg)
+
+2. Вводим команду `pip install selene --pre` и нажимаем Enter.
+3. Установка может занять несколько минут. Поэтому дожидаемся завершения установки.
+4. После завершения установки видим строчку с установленными зависимостями которые необходимы для работы Selene.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/selene.jpeg)

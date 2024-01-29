@@ -1,13 +1,12 @@
-Pytest — полнофункциональная библиотека для тестирования на Python, которая помогает писать более качественный код.
+Pytest — это фреймворк для тестирования на языке Python. Он позволяет писать тесты в более простом и понятном виде.
 
-## Windows
-1. Открываем командную строку.
-2. Вводим команду `pip install pytest` и нажимаем Enter.
-3. Если на компьютере установлено сразу две версии Python, то команда выше может не сработать. Поэтому можно попробовать ввести `pip3 install pytest` или `python -m pip install pytest`.
-4. Дожидаемся конца установки.
+## Windows и macOS
+1. Открываем терминал в проекте( для этого нажимаем на иконку терминала в PyCharm)
 
-## macOS
-1. Открываем терминал.
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/pytest.jpeg)
+
 2. Вводим команду `pip install pytest` и нажимаем Enter.
-3. Если на компьютере установлено сразу две версии Python, то команда выше может не сработать. Поэтому можно попробовать ввести `pip3 install pytest` или `python -m pip install pytest`.
-4. Дожидаемся конца установки.
+3. Установка может занять немного времени. Поэтому дожидаемся завершения установки.
+4. После завершения установки видим строчку с установленными зависимостями которые необходимы для работы Pytest.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/pytest_terminal.jpeg)
