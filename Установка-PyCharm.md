@@ -1,29 +1,61 @@
 PyCharm — интегрированная среда разработки (IDE) для языка программирования Python. PyCharm распространяется в двух версиях: Professional и Community. Первая позволяет работать одновременно с Python, HTML, JS и SQL, предназначается для веб-разработки и научных исследований и распространяется по подписочной модели. Вторая версия поддерживает только работу с Python и распространяется бесплатно.
 
 ## Windows
-1. Переходим по [ссылке](https://www.jetbrains.com/ru-ru/toolbox-app/) на страницу Jetbrains Toolbox.
-2. Выбираем `.exe` файл и нажимаем на кнопку «Скачать».
-3. Открываем скачанный файл и нажимаем кнопку Install.
+1. Переходим по [ссылке](https://www.jetbrains.com/ru-ru/pycharm/download/) на страницу Jetbrains PyCharm. 
+2. Прокручиваем страницу до раздела PyCharm Community Edition и нажимаем на кнопку `Скачать`
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/py/win-1.png)
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-1.png)
 
-4. Запускаем Toolbox и выбираем в меню PyCharm Community.
+3. Открываем скачанный файл и нажимаем кнопку Next.
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/py/win-2.png)
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-2.png)
 
-5. Нажимаем Install.
+4. Выбираем путь установки(путь можно не менять и оставить по умолчанию) и нажимаем кнопку Next.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-3.png)
+
+5. Выбираем отметку «Update PATH variable», а также «Create associations for .py files». По необходимости можно указать отметку «Create desktop shortcut». Нажимаем кнопку Next.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-4.png)
+
+6. Нажимаем кнопку Install.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-5.png)
+
+7. Установка может занять некоторое время. Поэтому дожидаемся завершения установки.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-6.png)
+
 6. Перезагружаем компьютер.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-7.png)
+
+7. После перезагрузки компьютера запускаем PyCharm. При первом запуске PyCharm может запросить принять лицензионное соглашение. Отмечаем пункт «I confirm» и нажимаем кнопку Continue.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-8.png)
 
 ## macOS
-1. Переходим по [ссылке](https://www.jetbrains.com/ru-ru/toolbox-app/) на страницу Jetbrains Toolbox.
-2. Нажимаем на кнопку «Скачать».
+1. Переходим по [ссылке](https://www.jetbrains.com/ru-ru/pycharm/download/) на страницу Jetbrains PyCharm. 
+2. Прокручиваем страницу до раздела PyCharm Community Edition и нажимаем на кнопку `Скачать`
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/m-1.png)
+
 3. Открываем скачанный файл и перетаскиваем в папку Applications.
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/py/mac-1.png)
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/m-1_1.png)
 
-4. Запускаем Toolbox и выбираем в меню PyCharm Community.
+4. Ждем пока файл скопируется в папку Applications и установится.
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/py/mac-2.png)
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/m-2.png)
 
-5. Нажимаем Install.
-6. Перезагружаем компьютер.
+5. После установки запускаем PyCharm. При первом запуске PyCharm может запросить подтверждение открытия. Нажимаем Открыть.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/m-3.png)
+
+6. PyCharm может запросить принять лицензионное соглашение. Отмечаем пункт «I confirm» и нажимаем кнопку Continue.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/m-4.png)
+
+7. Не одобряем data sharing и нажимаем кнопку Don't send.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/m-5.png)
