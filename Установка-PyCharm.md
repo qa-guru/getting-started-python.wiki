@@ -1,4 +1,4 @@
-PyCharm — интегрированная среда разработки (IDE) для языка программирования Python. PyCharm распространяется в двух версиях: Professional и Community. Первая позволяет работать одновременно с Python, HTML, JS и SQL, предназначается для веб-разработки и научных исследований и распространяется по подписочной модели. Вторая версия поддерживает только работу с Python и распространяется бесплатно.
+PyCharm — интегрированная среда разработки (IDE) для языка программирования Python. PyCharm распространяется в двух версиях: Professional и Community. Первая позволяет работать одновременно с Python, HTML, JS и SQL, предназначается для веб-разработки и научных исследований. Вторая версия поддерживает только работу с Python и распространяется бесплатно.
 
 ## Windows
 1. Переходим по [ссылке](https://www.jetbrains.com/ru-ru/pycharm/download/) на страницу Jetbrains PyCharm. 
@@ -44,7 +44,7 @@ PyCharm — интегрированная среда разработки (IDE)
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/m-1_1.png)
 
-4. Ждем пока файл скопируется в папку Applications и установится.
+4. Ждем пока файл копируется в папку Applications и установится.
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/m-2.png)
 

@@ -3,7 +3,7 @@ Pytest — это фреймворк для тестирования на язы
 # В данном уроке не нужно устанавливать Pytest, так запуск тестов будет осуществляться через PyCharm.
 
 ## Windows и macOS
-1. Открываем терминал в проекте( для этого нажимаем на иконку терминала в PyCharm)
+1. Открываем терминал в проекте(для этого нажимаем на иконку терминала в PyCharm)
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/pytest.jpeg)
 

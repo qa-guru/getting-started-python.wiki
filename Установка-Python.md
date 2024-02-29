@@ -79,7 +79,7 @@ Pip — система управления пакетами, используе
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/python/mac-6.png)
 
-В конце установки необходмо нажать кнопку «Закрыть» и установка завершена.
+В конце установки необходимо нажать кнопку «Закрыть» и установка завершена.
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/python/mac-7.png)
 

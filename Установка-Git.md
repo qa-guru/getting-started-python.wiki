@@ -7,7 +7,7 @@
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/py/git_w1.jpeg)
 
-3. Выбрать розрядность системы и нажать ```Git for Windows Setup```;
+3. Выбрать разрядность системы и нажать ```Git for Windows Setup```;
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/py/git_w2.jpeg)
 

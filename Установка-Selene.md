@@ -1,7 +1,9 @@
 Selene — библиотека для браузерных UI-тестов на Python
 
+# Установка Selene происходит в 7 пункте, если установка не произошла или не удалась, то возвращаемся к этому пункту и выполняем его.
+
 ## Windows и macOS
-1. Открываем терминал в проекте( для этого нажимаем на иконку терминала в PyCharm)
+1. Открываем терминал в проекте(для этого нажимаем на иконку терминала в PyCharm)
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/terminal_w.jpeg)
 
