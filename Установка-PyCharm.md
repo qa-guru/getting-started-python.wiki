@@ -14,9 +14,15 @@ PyCharm — интегрированная среда разработки (IDE)
 
 ![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-3.png)
 
-5. Выбираем отметку «Update PATH variable», а также «Create associations for .py files». По необходимости можно указать отметку «Create desktop shortcut». Нажимаем кнопку Next.
+5. Выбираем отметку `Update PATH variable`, а также `Create associations for .py files`. По необходимости можно указать отметку `Create desktop shortcut` и `Add "Open Folder as Project"`. Нажимаем кнопку Next.
 
-![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/w-4.png)
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/install_pycharm.jpeg)
+
+Если указали отметку `Add "Open Folder as Project"` то в контекстном меню Windows появится новый пункт `Open Folder as PyCharm Project`.
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/open_folder.jpeg)
+
+![](https://raw.githubusercontent.com/qa-guru/getting-started-python/prepare-for-intro-lesson/src/img/pycharm/open_folder_1.jpeg)
 
 6. Нажимаем кнопку Install.
 
